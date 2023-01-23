@@ -4,45 +4,41 @@
 from ezsgame import *
 from random import choice
 
-# Create a window with a title
-window = Window(title="Bouncing Ball - (Code Sample)")
+# Create the main window for the game
+window = Window(title="Bouncing Ball - (Code Sample)", show_fps=True)
 
-# Create a white ball in the center of the window
+# Create the ball object
 ball = Circle(
-    pos=Pos("center", "center"),
+    pos=Pos("center", "center"), # position the ball in the center of the window
     radius=30,
-    color="white"
-)
+    color="white" # set the color of the ball to white
+) 
 
-# Set the ball's initial speed to a random value
-speed: List[int] = [choice((-5, 5)), choice((-5, 5))]
+# Create variables to store the ball's speed
+speed: List[int] = [choice((-5, 5)), choice((-5, 5))] # start with random speed
 
 # Main game loop
 while True:
-    # Check for any events (like closing the window)
     window.check_events()
-
-    # Clear the window to black
     window.fill("black")
 
-    # ---------- Game Logic -------------
-    # Check if the ball has hit the top or bottom of the window
+    # Game logic
+
+    # Check if the ball hits the top or bottom of the window
     if (ball.pos.y - ball.radius) <= 0 or (ball.pos.y + ball.radius) >= window.size.height:
-        # If it has, invert the y-speed
+        # Invert the y-speed to make the ball bounce
         speed[1] *= -1
 
-    # Check if the ball has hit the left or right of the window
+    # Check if the ball hits the left or right of the window
     if (ball.pos.x - ball.radius) <= 0 or (ball.pos.x + ball.radius) >= window.size.width:
-        # If it has, invert the x-speed
+        # Invert the x-speed to make the ball bounce
         speed[0] *= -1
 
-    # Add the current speed to the ball's position
-    ball.pos += speed
+    # Add the speed to the ball's position
+    ball.pos += speed 
 
-    # --------- Drawing -----------
-    # Draw the ball on the screen
-    ball.draw()
+    # Drawing
+    ball.draw() # Draw the ball on the screen
 
-    # Update the window
-    window.update()
+    window.update() # Update the screen
 ```
