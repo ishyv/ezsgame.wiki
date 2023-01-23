@@ -1,15 +1,24 @@
-# Welcome to EZSGAME
+# Welcome to the ezsgame Wiki!
 
-EZSGAME is a library built on top of Pygame that makes it easy to create and manipulate 2D graphics. It offers simplification in usual tasks such as creating objects, positioning them, and styling them, making it easy for beginners to use. With EZSGAME, you can easily create interactive games, animations, and visualizations without having to worry about the complexity of Pygame.
+ezsgame is a python library for creating games with a simple and easy to use API. It is built on top of the pygame library.
 
-EZSGAME works seamlessly with Pygame, and most of your Pygame code will work with minimal changes. Whether you're a beginner or an experienced Pygame developer, EZSGAME has something to offer.
+## Getting Started
 
-Check out some of the sample projects created with EZSGAME:
+To get started with ezsgame, you will first need to install pygame. You can do this by running the following command:
 
-- **Sample Project 1**: [Screenshot/Gif]
-- **Sample Project 2**: [Screenshot/Gif]
-- **Sample Project 3**: [Screenshot/Gif]
+```bash
+pip install pygame
+```
+Next, you can install ezsgame by running:
 
-To get started with EZSGAME, check out the [Getting Started](link) section. If you're already familiar with the basics, head over to the [Core Concepts](link) to learn more about the key features of EZSGAME. For detailed documentation, check out the [Reference](link) section.
+``bash
+pip install ezsgame
+```
 
-Happy coding!
+## Key Features
+- Object-oriented approach to game development
+- Built-in support for common game objects such as buttons, labels, and images
+- Easy to use event handling system
+- Built-in support for game states and transitions
+- Built-in support for sprite animations
+- Built-in support for game groups and collision detection
