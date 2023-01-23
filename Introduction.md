@@ -1,0 +1,10 @@
+# Introduction to ezsgame
+ezsgame is a python library for creating 2D games and interactive applications, it is built on top of Pygame library, and it allows you to create games and interactive applications with ease. The library is designed to make game development as simple as possible, by providing a set of pre-built classes and methods that abstract away the low-level details of Pygame, so that you can focus on creating your game or application.
+
+One of the main features of ezsgame is that it provides a set of classes that represent different objects commonly found in games and interactive applications, such as windows, buttons, text, images, etc. These classes provide a simple and intuitive interface for creating and manipulating these objects. For example, you can create a button by simply creating a new instance of the Button class, and you can change its color, text, and size by changing the corresponding properties of the class.
+
+Another feature of ezsgame is that it provides a set of methods for handling events, such as mouse clicks, key presses, and other user inputs. These methods allow you to create event listeners that execute code when a specific event occurs. For example, you can create an event listener that increases a counter variable when a button is clicked.
+
+ezsgame also provides a set of utility methods that allow you to perform common tasks, such as centering objects, getting the mouse position, etc. These methods are designed to be simple and easy to use, and they can save you a lot of time and effort when developing your game or application.
+
+Overall, ezsgame is a powerful and easy-to-use library that can help you create games and interactive applications quickly and easily. Whether you are a beginner or an experienced developer, ezsgame can help you take your game development skills to the next level.
