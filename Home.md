@@ -11,11 +11,12 @@ pip install pygame
 ```
 Next, you can install ezsgame by running:
 
-``bash
+```bash
 pip install ezsgame
 ```
 
 ## Key Features
+
 - Object-oriented approach to game development
 - Built-in support for common game objects such as buttons, labels, and images
 - Easy to use event handling system
