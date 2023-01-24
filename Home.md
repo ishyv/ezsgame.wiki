@@ -20,6 +20,4 @@ pip install ezsgame
 - Object-oriented approach to game development
 - Built-in support for common game objects such as buttons, labels, and images
 - Easy to use event handling system
-- Built-in support for game states and transitions
-- Built-in support for sprite animations
 - Built-in support for game groups and collision detection
